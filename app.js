@@ -260,9 +260,9 @@
 
     var h = '<div class="hero"><h1>' + esc(t('owner.title')) + '</h1><p>' + esc(t('brand.tag')) + '</p></div>';
     h += '<div class="owner-head"><div class="datenav">' +
-      '<button class="icon-btn" type="button" data-action="owner-day" data-delta="-1" aria-label="' + esc(t('owner.prev')) + '"><svg viewBox="0 0 24 24">' + (state.lang === 'ar' ? '<path d="M15 5l-7 7 7 7"/>' : '<path d="M9 5l7 7-7 7"/>') + '</svg></button>' +
+      '<button class="icon-btn" type="button" data-action="owner-day" data-delta="-1" aria-label="' + esc(t('owner.prev')) + '"><svg viewBox="0 0 24 24">' + (state.lang === 'ar' ? '<path d="M9 5l7 7-7 7"/>' : '<path d="M15 5l-7 7 7 7"/>') + '</svg></button>' +
       '<span class="label">' + esc(dayLabel(parseISO(date))) + '</span>' +
-      '<button class="icon-btn" type="button" data-action="owner-day" data-delta="1" aria-label="' + esc(t('owner.next')) + '"><svg viewBox="0 0 24 24">' + (state.lang === 'ar' ? '<path d="M9 5l7 7-7 7"/>' : '<path d="M15 5l-7 7 7 7"/>') + '</svg></button>' +
+      '<button class="icon-btn" type="button" data-action="owner-day" data-delta="1" aria-label="' + esc(t('owner.next')) + '"><svg viewBox="0 0 24 24">' + (state.lang === 'ar' ? '<path d="M15 5l-7 7 7 7"/>' : '<path d="M9 5l7 7-7 7"/>') + '</svg></button>' +
       '<button class="btn btn-sm" type="button" data-action="owner-today">' + esc(t('owner.today')) + '</button>' +
       '</div></div>';
 
