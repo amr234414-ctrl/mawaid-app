@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="مواعيد — نظام حجز مواعيد للصالونات والعيادات والمحلات. عربي وإنجليزي.">
+<meta name="color-scheme" content="light">
+<title>مواعيد — حجز المواعيد</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d28d9'/%3E%3Cpath d='M10 8v4M22 8v4M8 14h16M9 8h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/" data-action="mode" data-mode="book">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="20" height="20"><path d="M10 8v4M22 8v4M8 14h16M9 8h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H9a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong id="brandName">مواعيد</strong>
+        <small id="brandTag">حجز مواعيد</small>
+      </span>
+    </a>
+
+    <div class="topbar-actions">
+      <div class="segmented" role="tablist" aria-label="View">
+        <button class="seg" id="segBook" type="button" data-action="mode" data-mode="book">احجز موعد</button>
+        <button class="seg" id="segOwner" type="button" data-action="mode" data-mode="owner">لوحة المحل</button>
+      </div>
+      <button class="lang-btn" id="langBtn" type="button" data-action="lang" aria-label="Switch language">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.2 9.5h17.6M3.2 14.5h17.6M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+        <span id="langLabel">English</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <span id="footNote">ديمو — البيانات بتتخزن في المتصفح ده بس.</span>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
